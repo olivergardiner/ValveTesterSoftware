@@ -11,3 +11,11 @@ This application is a complement to the Firmware project (https://github.com/oli
 ### Environment
 
 The project uses QT6 and CMake, and can easily be built with QT Creator or VS Code. You will need to install QT with a QT6 Kit, and if you want to use the MSVC compilers then you will need to install Visual Studio and the Windows SDK (for the debugger).
+
+## Development documentation
+
+Start with [AGENTS.md](AGENTS.md) for contributor guidance and the
+[design documentation index](docs/design/README.md) for architecture, serial
+protocol, sweep/data semantics and companion firmware notes. The
+[roadmap](docs/design/roadmap.md) records proposed follow-up work separately
+from current behaviour.
